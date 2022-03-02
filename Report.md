@@ -227,8 +227,8 @@ in parallel, so the developer's job is to keep as many work items occupied
 as possible. For example, on a single-threaded CPU, a developer might use nested 
 loops to visit all of a problem space. Instead, OpenCL will just supply a kernel 
 with a couple of variables representing a general position in the problem space. 
-The developer learns to trust OpenCL to "unroll" the problem space so they can 
-focus on simple, non-conflicting thread action.
+OpenCL "unrolls" the problem space so the developer can focus on simple, 
+non-conflicting thread action.
 
 Another thing that affects OpenCL performance is branching points (if/else statements).
 A branch taken by only one work item might delay the work of thousands of its
